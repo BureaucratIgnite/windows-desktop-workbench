@@ -25,7 +25,7 @@
 
 <!-- زرار 1 -->
 <div align="center">
-  <a href="https://share.google/v5KcJp5wUtM5dKKlS">
+  <a href="https://share.google/gPbd1GCRbwSPSaMig">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
@@ -244,7 +244,7 @@ Word، Excel، PowerPoint، Outlook، Access وغيرهم.
 
 <!-- زرار 3 -->
 <div align="center">
-  <a href="https://share.google/v5KcJp5wUtM5dKKlS">
+  <a href="https://share.google/gPbd1GCRbwSPSaMig">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
